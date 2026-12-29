@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "dsan-perfectcue",
+	"name": "dsan-perfectcue",
+	"shortname": "PerfectCue",
+	"description": "Controls a DSAN PerfectCue through a Global Caché TCP to serial adapter",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-dsan-perfectcue.git",
+	"bugs": "https://github.com/bitfocus/companion-module-dsan-perfectcue/issues",
+	"maintainers": [
+		{
+			"name": "Per Røine",
+			"email": "per.roine@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "DSAN",
+	"products": ["PerfectCue"],
+	"keywords": ["Presentation", "Cue light"]
+}
